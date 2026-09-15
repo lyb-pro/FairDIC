@@ -1,6 +1,6 @@
-# FairHINT
+# FairDIC
 
-**FairHINT**: Fairness Course Recommendation via Fusing Heterogeneous Information Networks and Textual Content
+**FairDIC**:Fair Course Recommendation under Interaction Imbalance via Dual-Level Information Compensation
 
 面向 MOOC 场景的公平性课程推荐方法。通过异构信息网络（HIN）结构嵌入与课程文本语义嵌入的门控融合，为低活跃用户生成可靠伪交互，在提升推荐准确率的同时缩小用户群体间的性能差距。
 
@@ -35,7 +35,7 @@
 - CUDA（可选，用于加速 HIN2Vec 训练）
 
 ```bash
-cd FairHINT
+cd FairDIC
 pip install -r requirements.txt
 ```
 
@@ -50,7 +50,7 @@ pip install tensorboardX
 ### Step 0：进入项目目录
 
 ```bash
-cd FairHINT
+cd FairDIC
 ```
 
 ### Step 1：结构路径 — 元路径游走 + HIN2Vec
@@ -76,13 +76,13 @@ python augment_with_existing_embeddings.py
 
 
 ### Step 4：下游推荐评估
-FairHINT 输出增强训练集后，可接入任意基座推荐器。
+FairDIC 输出增强训练集后，可接入任意基座推荐器。
 
 
 ## 引用
 
-若本代码对您的研究有帮助，请引用 FairHINT 论文：
+若本代码对您的研究有帮助，请引用 FairDIC 论文：
 
 ```
-FairHINT: Fairness Course Recommendation via Fusing Heterogeneous Information Networks and Textual Content
+FairDIC: Fair Course Recommendation under Interaction Imbalance via Dual-Level Information Compensation
 ```
